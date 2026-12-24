@@ -1,4 +1,4 @@
 //your JS code here. I
-document.addeventListener("DOMContentLoaded", function(){
+document.addEventListener("DOMContentLoaded", function(){
 	console.log("DOM load success");
 });
